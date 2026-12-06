@@ -3,6 +3,9 @@
 name: Matetrack
 on:
   workflow_call:
+permissions:
+  contents: read
+
 jobs:
   Matetrack:
     name: Matetrack

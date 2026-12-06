@@ -3,6 +3,9 @@ name: WASM Compilation
 on:
   workflow_call:
 
+permissions:
+  contents: read
+
 jobs:
   wasm:
     name: wasm (${{ matrix.arch }})

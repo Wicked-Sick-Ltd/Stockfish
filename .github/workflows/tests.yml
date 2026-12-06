@@ -1,6 +1,9 @@
 name: Tests
 on:
   workflow_call:
+permissions:
+  contents: read
+
 jobs:
   Test-Targets:
     name: ${{ matrix.config.name }}

@@ -1,6 +1,9 @@
 name: IWYU
 on:
   workflow_call:
+permissions:
+  contents: read
+
 jobs:
   Analyzers:
     name: Check includes
