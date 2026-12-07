@@ -5,6 +5,9 @@ on:
       matrix:
         type: string
         required: true
+permissions:
+  contents: read
+
 jobs:
   Compilation:
     name: "Android build: ${{ matrix.config.name }} ${{ matrix.binaries }}"

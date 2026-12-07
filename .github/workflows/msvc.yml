@@ -3,6 +3,9 @@ name: MSVC
 on:
   workflow_call:
 
+permissions:
+  contents: read
+
 jobs:
   msvc:
     name: ${{ matrix.name }} (msvc)
